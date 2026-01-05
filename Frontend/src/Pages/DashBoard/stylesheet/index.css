@@ -1,0 +1,120 @@
+@import "tailwindcss";
+
+@theme {
+  --color-gray-850: #1f2937;
+  --color-gray-950: #030712;
+  --color-custom-bg: #161616;
+  --color-custom-text: #FAF9F6;
+}
+
+body {
+  margin: 0;
+  font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', 'Roboto', sans-serif;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+  background-color: #161616;
+  color: #FAF9F6;
+}
+
+/* Set the root background */
+#root {
+  background-color: #161616;
+  min-height: 100vh;
+}
+
+/* Override any existing background colors */
+html {
+  background-color: #161616;
+}
+
+/* Custom utility classes */
+.bg-custom-bg {
+  background-color: #161616;
+}
+
+.text-custom {
+  color: #FAF9F6;
+}
+
+.bg-custom-black {
+  background-color: #000000;
+}
+
+/* Override existing classes for better contrast */
+.bg-gray-900 {
+  background-color: #000000 !important;
+}
+
+.bg-gray-800 {
+  background-color: #161616 !important;
+}
+
+.text-white {
+  color: #FAF9F6 !important;
+}
+
+.text-gray-400 {
+  color: #9CA3AF !important;
+}
+
+.text-gray-300 {
+  color: #D1D5DB !important;
+}
+
+/* Markdown styling for chat bubbles */
+.markdown-bubble {
+  font-size: 15px;
+  line-height: 1.5;
+}
+
+.markdown-bubble h1, 
+.markdown-bubble h2, 
+.markdown-bubble h3 {
+  color: #ffffff;
+  border-bottom: 1px solid #333;
+  padding-bottom: 0.3rem;
+}
+
+.markdown-bubble code {
+  font-family: 'Consolas', 'Monaco', 'Courier New', monospace;
+}
+
+.markdown-bubble pre {
+  max-width: 100%;
+}
+
+.markdown-bubble a {
+  text-decoration: underline;
+}
+
+.markdown-bubble ul, 
+.markdown-bubble ol {
+  margin-left: 0.5rem;
+}
+
+.markdown-bubble p:last-child {
+  margin-bottom: 0;
+}
+
+.markdown-bubble blockquote {
+  border-left: 3px solid #6E56CF;
+  padding-left: 1rem;
+  margin-left: 0;
+  margin-right: 0;
+  font-style: italic;
+  color: #bebebe;
+}
+
+/* Improved code block styling */
+.markdown-bubble pre code {
+  display: block;
+  padding: 0.5rem;
+  line-height: 1.4;
+}
+
+.dashboard-root {
+  height: 100vh;
+  max-height: 100vh;
+  overflow: hidden;
+  position: relative;
+}
