@@ -69,11 +69,3 @@ npm install
 # OPENROUTER_API_KEY=your_key_here
 npm run start:dev
 ```
-
-## <!--
-
-## 🎥 Video
-
--->
-
-<!-- Attach your demo video here -->
