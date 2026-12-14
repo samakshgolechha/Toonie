@@ -116,7 +116,7 @@ const Navbar: React.FC = () => {
 
           {/* GitHub */}
           <a
-            href="https://github.com/SarthakKala/Toonie"
+            href="https://github.com/samakshgolechha/Toonie"
             target="_blank"
             rel="noopener noreferrer"
             style={navLinkStyle}
